@@ -1,52 +1,264 @@
+
 <!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sorry Mim ❤️</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--pink:#ff6b9a;--deep:#c9184a;--ink:#64263f;--pale:#fff0f5}
-body{font-family:'Hind Siliguri',sans-serif;background:linear-gradient(145deg,#fff6f9,#ffe3ed);color:var(--ink);min-height:100vh;overflow-x:hidden}
-.wrap{width:min(100% - 28px,560px);margin:auto;padding:22px 0 30px}
-.top{text-align:center;padding:26px 16px 22px;background:linear-gradient(145deg,#ff9fbd,#e83e73);border-radius:26px;color:white;box-shadow:0 12px 30px #d6336c30;position:relative;overflow:hidden}
-.top:before,.top:after{content:"♡";position:absolute;color:#ffffff55;font-size:90px}
-.top:before{left:-8px;top:-24px}.top:after{right:-8px;bottom:-42px}
-.heart{font-size:48px;display:block;animation:pulse 1.5s infinite}
-@keyframes pulse{50%{transform:scale(1.15)}}
-.script{font-family:'Great Vibes',cursive;font-size:clamp(48px,13vw,68px);line-height:1.15;margin:3px 0}
-.top h2{font-size:22px;font-weight:600}
-.top p{font-size:15px;line-height:1.65;margin:8px auto 0;max-width:380px}
-.card{background:#fff;border:1px solid #ffd5e3;border-radius:22px;padding:20px;margin-top:16px;box-shadow:0 7px 22px #b91c4b0d}
-h3{color:var(--deep);font-size:21px;margin-bottom:9px;text-align:center}
-.note{background:#fff8fa;border:1px dashed #f4a4bd;border-radius:16px;padding:17px 16px;line-height:1.9;font-size:16px}
+
+:root{
+--pink:#ff6b9a;
+--deep:#c9184a;
+--ink:#64263f;
+--pale:#fff0f5
+}
+
+body{
+font-family:'Hind Siliguri',sans-serif;
+background:linear-gradient(145deg,#fff6f9,#ffe3ed);
+color:var(--ink);
+min-height:100vh;
+overflow-x:hidden
+}
+
+.wrap{
+width:min(100% - 28px,560px);
+margin:auto;
+padding:22px 0 30px
+}
+
+.top{
+text-align:center;
+padding:26px 16px 22px;
+background:linear-gradient(145deg,#ff9fbd,#e83e73);
+border-radius:26px;
+color:white;
+box-shadow:0 12px 30px #d6336c30;
+position:relative;
+overflow:hidden
+}
+
+.top:before,.top:after{
+content:"♡";
+position:absolute;
+color:#ffffff55;
+font-size:90px
+}
+
+.top:before{left:-8px;top:-24px}
+.top:after{right:-8px;bottom:-42px}
+
+.heart{
+font-size:48px;
+display:block;
+animation:pulse 1.5s infinite
+}
+
+@keyframes pulse{
+50%{transform:scale(1.15)}
+}
+
+.script{
+font-family:'Great Vibes',cursive;
+font-size:clamp(48px,13vw,68px);
+line-height:1.15;
+margin:3px 0
+}
+
+.top h2{
+font-size:22px;
+font-weight:600
+}
+
+.top p{
+font-size:15px;
+line-height:1.65;
+margin:8px auto 0;
+max-width:380px
+}
+
+.card{
+background:#fff;
+border:1px solid #ffd5e3;
+border-radius:22px;
+padding:20px;
+margin-top:16px;
+box-shadow:0 7px 22px #b91c4b0d
+}
+
+h3{
+color:var(--deep);
+font-size:21px;
+margin-bottom:9px;
+text-align:center
+}
+
+.note{
+background:#fff8fa;
+border:1px dashed #f4a4bd;
+border-radius:16px;
+padding:17px 16px;
+line-height:1.9;
+font-size:16px
+}
+
 .note p+p{margin-top:9px}
-.sign{text-align:right;color:var(--deep);font-weight:600;margin-top:10px}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
-.gallery figure{background:#fff0f5;border-radius:14px;padding:7px;min-width:0}
-.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:10px;display:block}
-.gallery figcaption{text-align:center;font-size:13px;padding:5px 2px 1px;color:#9b3157}
-.delete-photo{display:block;width:100%;margin-top:7px;padding:7px 10px;background:#c9184a;color:#fff;border:0;border-radius:10px;font-family:inherit;font-size:13px;cursor:pointer}
-.music-controls{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}
-button{border:0;border-radius:30px;padding:11px 20px;background:var(--deep);color:white;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer}
-button.secondary{background:#ffe8f0;color:#a51d4d;border:1px solid #ffc3d7}
+
+.sign{
+text-align:right;
+color:var(--deep);
+font-weight:600;
+margin-top:10px
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:10px;
+margin-top:12px
+}
+
+.gallery figure{
+background:#fff0f5;
+border-radius:14px;
+padding:7px;
+min-width:0
+}
+
+.gallery img{
+width:100%;
+aspect-ratio:1/1;
+object-fit:cover;
+border-radius:10px;
+display:block
+}
+
+.gallery figcaption{
+text-align:center;
+font-size:13px;
+padding:5px 2px 1px;
+color:#9b3157
+}
+
+.delete-photo{
+display:block;
+width:100%;
+margin-top:7px;
+padding:7px 10px;
+background:#c9184a;
+color:#fff;
+border:0;
+border-radius:10px;
+font-family:inherit;
+font-size:13px;
+cursor:pointer
+}
+
+.music-controls{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:8px;
+flex-wrap:wrap;
+margin-top:12px
+}
+
+button{
+border:0;
+border-radius:30px;
+padding:11px 20px;
+background:var(--deep);
+color:white;
+font-family:inherit;
+font-size:15px;
+font-weight:600;
+cursor:pointer
+}
+
+button.secondary{
+background:#ffe8f0;
+color:#a51d4d;
+border:1px solid #ffc3d7
+}
+
 .question{text-align:center}
-.question p{line-height:1.7;margin:0 auto 13px;max-width:390px}
-.actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
-#reply{display:none;margin-top:14px;background:#fff0f5;border-radius:14px;padding:13px;line-height:1.7;color:#9d2452}
+
+.question p{
+line-height:1.7;
+margin:0 auto 13px;
+max-width:390px
+}
+
+.actions{
+display:flex;
+justify-content:center;
+gap:8px;
+flex-wrap:wrap
+}
+
+#reply{
+display:none;
+margin-top:14px;
+background:#fff0f5;
+border-radius:14px;
+padding:13px;
+line-height:1.7;
+color:#9d2452
+}
+
 #reply.show{display:block}
-footer{text-align:center;padding:18px 8px 0;color:#a64b6d;font-size:14px}
+
+footer{
+text-align:center;
+padding:18px 8px 0;
+color:#a64b6d;
+font-size:14px
+}
+
 footer b{color:var(--deep)}
-.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
-.float{position:absolute;bottom:-35px;animation:up linear forwards;opacity:.75}
-@keyframes up{to{transform:translateY(-110vh) rotate(300deg);opacity:0}}
-@media(max-width:360px){.wrap{width:calc(100% - 20px)}.card{padding:16px}.top{padding:22px 12px}.gallery{grid-template-columns:1fr 1fr}}
+
+.hearts{
+position:fixed;
+inset:0;
+pointer-events:none;
+overflow:hidden;
+z-index:5
+}
+
+.float{
+position:absolute;
+bottom:-35px;
+animation:up linear forwards;
+opacity:.75
+}
+
+@keyframes up{
+to{
+transform:translateY(-110vh) rotate(300deg);
+opacity:0
+}
+}
+
+@media(max-width:360px){
+.wrap{width:calc(100% - 20px)}
+.card{padding:16px}
+.top{padding:22px 12px}
+.gallery{grid-template-columns:1fr 1fr}
+}
 </style>
 </head>
+
 <body>
+
 <div class="hearts" id="hearts"></div>
+
 <main class="wrap">
+
 <header class="top">
 <span class="heart">❤️</span>
 <div class="script">My Dear Mim</div>
@@ -56,105 +268,173 @@ footer b{color:var(--deep)}
 
 <section class="card">
 <h3>💌 শুধু তোমার জন্য</h3>
+
 <div class="note">
 <p>প্রিয় Mim,</p>
+
 <p>আমি জানি, আমার কোনো কথা বা কাজে তুমি কষ্ট পেয়েছো। তোমার মন খারাপের কারণ হওয়ার জন্য আমি মন থেকে সরি।</p>
+
 <p>আমি কখনোই চাইনি তোমাকে কষ্ট দিতে। হয়তো আমি ভুল করেছি, হয়তো তোমার মনের কথাটা ঠিকভাবে বুঝতে পারিনি।</p>
+
 <p>আমি আমার ভুলটা বুঝতে চাই, তোমার কথা মন দিয়ে শুনতে চাই এবং নিজেকে আরও ভালো করার চেষ্টা করতে চাই।</p>
+
 <p>তোমার অনুভূতিগুলো আমার কাছে গুরুত্বপূর্ণ। তুমি যখন প্রস্তুত হবে, আমি তোমার সাথে কথা বলতে চাই।</p>
+
 <p><b>আমাকে ক্ষমা করে দিও, Mim। আমি সত্যিই দুঃখিত। ❤️</b></p>
+
 <div class="sign">— শুধু তোমারই ❤️</div>
 </div>
 </section>
 
 <section class="card">
 <h3>🌷 আমাদের স্মৃতিগুলো</h3>
+
 <div class="gallery" id="gallery">
+
 <figure>
 <img src="memory-1.jpeg" alt="আমাদের স্মৃতি ১">
 <figcaption>একটি সুন্দর স্মৃতি 💕</figcaption>
 <button class="delete-photo" type="button">🗑️ ছবি সরিয়ে ফেলো</button>
 </figure>
+
 <figure>
 <img src="memory-2.jpeg" alt="আমাদের স্মৃতি ২">
 <figcaption>আরেকটি সুন্দর স্মৃতি 💕</figcaption>
 <button class="delete-photo" type="button">🗑️ ছবি সরিয়ে ফেলো</button>
 </figure>
+
 </div>
+
 <div class="music-controls">
-<button id="musicBtn" class="secondary" type="button">▶ ব্যাকগ্রাউন্ড গান চালাও</button>
+<button id="musicBtn" class="secondary" type="button">
+▶ ব্যাকগ্রাউন্ড গান চালাও
+</button>
 </div>
-<audio id="player" src="background.mp3" loop preload="auto"></audio>
+
+<!-- Background Music: Autoplay + Loop -->
+<audio
+id="player"
+src="background.mp3"
+autoplay
+loop
+preload="auto">
+</audio>
+
 </section>
 
 <section class="card question">
 <h3>🥺 একটা কথা বলি?</h3>
+
 <p>আমি চাই না তুমি তাড়াহুড়ো করে কিছু বলো। তুমি যখন স্বচ্ছন্দ বোধ করবে, আমরা কথা বলব। তোমার অনুভূতিকে আমি সম্মান করি।</p>
+
 <div class="actions">
 <button id="forgiveBtn" type="button">ঠিক আছে ❤️</button>
 <button class="secondary" id="talkBtn" type="button">আগে কথা বলি 💬</button>
 </div>
+
 <div id="reply"></div>
 </section>
-<footer>অনেক ভালোবাসা ও <b>একটা মন থেকে বলা সরি</b> ❤️<br>শুধু Mim-এর জন্য 🌹</footer>
+
+<footer>
+অনেক ভালোবাসা ও <b>একটা মন থেকে বলা সরি</b> ❤️
+<br>শুধু Mim-এর জন্য 🌹
+</footer>
+
 </main>
 
 <script>
-// ছবি সরানোর বাটন: এটি শুধু বর্তমান ব্রাউজার ভিউ থেকে ছবিটি লুকাবে;
-// GitHub Repository-র আসল ফাইল মুছবে না।
+
+// ছবি সরানোর বাটন
 document.querySelectorAll('.delete-photo').forEach(button=>{
-  button.addEventListener('click',()=>{
-    const figure=button.closest('figure');
-    if(figure) figure.remove();
-  });
+button.addEventListener('click',()=>{
+const figure=button.closest('figure');
+if(figure) figure.remove();
+});
 });
 
-// Background music: ব্রাউজার অটোপ্লে ব্লক করতে পারে,
-// তাই প্রথমবার বাটনে চাপলে গান শুরু হবে।
+
+// Background Music - Autoplay + Loop
 const player=document.getElementById('player');
 const musicBtn=document.getElementById('musicBtn');
-musicBtn.addEventListener('click',async()=>{
-  if(player.paused){
-    try{
-      await player.play();
-      musicBtn.textContent='⏸ গান থামাও';
-    }catch(error){
-      alert('গান চালু হয়নি। আবার বাটনে চাপ দিয়ে চেষ্টা করো।');
-    }
-  }else{
-    player.pause();
-    musicBtn.textContent='▶ ব্যাকগ্রাউন্ড গান চালাও';
-  }
+
+// ওয়েবসাইট খোলার সঙ্গে গান চালানোর চেষ্টা
+window.addEventListener('load',async()=>{
+try{
+await player.play();
+musicBtn.textContent='⏸ গান থামাও';
+}catch(error){
+musicBtn.textContent='▶ ব্যাকগ্রাউন্ড গান চালাও';
+}
 });
-player.addEventListener('play',()=>musicBtn.textContent='⏸ গান থামাও');
-player.addEventListener('pause',()=>musicBtn.textContent='▶ ব্যাকগ্রাউন্ড গান চালাও');
+
+// গান চালু ও বন্ধ করার বাটন
+musicBtn.addEventListener('click',async()=>{
+if(player.paused){
+try{
+await player.play();
+musicBtn.textContent='⏸ গান থামাও';
+}catch(error){
+alert('গান চালু করা যাচ্ছে না।');
+}
+}else{
+player.pause();
+musicBtn.textContent='▶ ব্যাকগ্রাউন্ড গান চালাও';
+}
+});
+
+// গান শেষ হলে আবার শুরু হবে
+player.addEventListener('ended',()=>{
+player.currentTime=0;
+player.play().catch(()=>{});
+});
+
+player.addEventListener('play',()=>{
+musicBtn.textContent='⏸ গান থামাও';
+});
+
+player.addEventListener('pause',()=>{
+musicBtn.textContent='▶ ব্যাকগ্রাউন্ড গান চালাও';
+});
+
 
 // Reply buttons
 const reply=document.getElementById('reply');
+
 document.getElementById('forgiveBtn').addEventListener('click',()=>{
-  reply.textContent='তোমার কথাটা আমার কাছে অনেক মূল্যবান, Mim। ধন্যবাদ। ❤️';
-  reply.classList.add('show');
-  burst();
+reply.textContent='তোমার কথাটা আমার কাছে অনেক মূল্যবান, Mim। ধন্যবাদ। ❤️';
+reply.classList.add('show');
+burst();
 });
+
 document.getElementById('talkBtn').addEventListener('click',()=>{
-  reply.textContent='অবশ্যই। আমি তোমার কথা মন দিয়ে শুনব। তুমি যখন চাইবে, তখন কথা বলব। ❤️';
-  reply.classList.add('show');
+reply.textContent='অবশ্যই। আমি তোমার কথা মন দিয়ে শুনব। তুমি যখন চাইবে, তখন কথা বলব। ❤️';
+reply.classList.add('show');
 });
+
 
 // Floating hearts
 const hearts=document.getElementById('hearts');
+
 function heart(){
-  const el=document.createElement('span');
-  el.className='float';
-  el.textContent=['💗','💕','❤️','🌸'][Math.floor(Math.random()*4)];
-  el.style.left=Math.random()*100+'vw';
-  el.style.fontSize=(15+Math.random()*16)+'px';
-  el.style.animationDuration=(6+Math.random()*4)+'s';
-  hearts.append(el);
-  setTimeout(()=>el.remove(),10000);
+const el=document.createElement('span');
+el.className='float';
+el.textContent=['💗','💕','❤️','🌸'][Math.floor(Math.random()*4)];
+el.style.left=Math.random()*100+'vw';
+el.style.fontSize=(15+Math.random()*16)+'px';
+el.style.animationDuration=(6+Math.random()*4)+'s';
+hearts.append(el);
+setTimeout(()=>el.remove(),10000);
 }
+
 setInterval(heart,1100);
-function burst(){for(let i=0;i<18;i++)setTimeout(heart,i*70);}
+
+function burst(){
+for(let i=0;i<18;i++){
+setTimeout(heart,i*70);
+}
+}
+
 </script>
+
 </body>
 </html>
